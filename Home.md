@@ -51,11 +51,12 @@ Es la clase **Producto**, que tiene de atributos:
 
 Dichos atributos corresponden a los que tenemos en la tabla de la **Base de datos**
 
-La clase también tiene los métods: getters, setters y toString
+La clase también tiene los métodos: getters, setters y toString
 
 
 ### product_dao.py
-
+Clase utilizada para acceder a una base de datos Postgres y realizar operaciones CRUD (Crear, Leer, Actualizar y Eliminar) sobre Productos.
+Contiene los métodos de clase seleccionar, insertar, actualizar y eliminar correspondientes a las operaciones CRUD.
 
 
 ---
