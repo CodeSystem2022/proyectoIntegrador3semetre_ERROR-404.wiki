@@ -1,4 +1,64 @@
-Welcome to the ERROR-404_Proyecto_3S wiki!
+:book: (ES)
+
+# Bienvenidos a la wiki de ERROR-404_Proyecto_3S
 
 En este proyecto simulamos pedidos de los productos en una cafetería en Python y usaremos PostgreSQL.
-In this project we simulate orders for the products in a coffee shop in Python and we will use PostgreSQL.
+
+---
+
+## ¿Cómo copiarte el repositorio y verlo localmente?
+
+- Desde la terminal creas una carpeta para tener el proyecto: `mkdir cafeteria`
+
+- Ingresas dentro de la carpeta: `de cafeteria`
+
+- Te clonas el repositorio: `git clone https://github.com/CodeSystem2022/ERROR-404_Proyecto_3S.git .`
+
+- Ya tenes el repositorio localmente en tu computadora. Recordá que debes crear la **base de datos**.
+
+ 
+
+---
+
+## ¿Cómo están organizados los archivos?
+
+```
+__init__.py
+capa_datos.py
+connection.py
+logger_base.py
+main.py
+product.py
+product_dao.py
+tempCodeRunnerFile.py
+```
+
+### __init__.py
+
+### capa_datos.py
+
+### connection.py
+
+### logger_base.py
+
+### main.py
+
+### product.py
+
+Es la clase **Producto**, que tiene de atributos:
+
+- idproducto
+
+- nombre
+
+- precio
+
+Dichos atributos corresponden a los que tenemos en la tabla de la **Base de datos**
+
+La clase también tiene los métods: getters, setters y toString
+
+### product_dao.py
+
+### tempCodeRunnerFile.py
+
+---
