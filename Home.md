@@ -24,24 +24,20 @@ En este proyecto simulamos pedidos de los productos en una cafetería en Python 
 
 ```
 __init__.py
-capa_datos.py
 connection.py
-logger_base.py
 main.py
 product.py
 product_dao.py
-tempCodeRunnerFile.py
 ```
 
 ### __init__.py
 
-### capa_datos.py
 
 ### connection.py
 
-### logger_base.py
 
 ### main.py
+
 
 ### product.py
 
@@ -57,8 +53,9 @@ Dichos atributos corresponden a los que tenemos en la tabla de la **Base de dato
 
 La clase también tiene los métods: getters, setters y toString
 
+
 ### product_dao.py
 
-### tempCodeRunnerFile.py
+
 
 ---
