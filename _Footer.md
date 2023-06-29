@@ -1,4 +1,4 @@
-<p style="text-align: center"><strong>Proyecto Cafetería</strong></p>
+<p style="text-align: center;"><strong>Proyecto Cafetería</strong></p>
 
 ---
 
