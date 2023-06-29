@@ -60,3 +60,10 @@ Contiene los métodos de clase seleccionar, insertar, actualizar y eliminar corr
 
 
 ---
+
+## UML
+
+![image](https://github.com/CodeSystem2022/ERROR-404_Proyecto_3S/assets/72580574/76caa729-235b-4aed-ac3f-9ba623ea9860)
+
+
+---
