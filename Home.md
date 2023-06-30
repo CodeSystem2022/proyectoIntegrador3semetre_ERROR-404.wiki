@@ -1,12 +1,10 @@
-:book: (ES)
-
-# Bienvenidos a la wiki de ERROR-404_Proyecto_3S
+# :book:  Bienvenidos a la wiki de ERROR-404_Proyecto_3S
 
 En este proyecto simulamos pedidos de los productos en una cafetería en Python y usaremos PostgreSQL.
 
 ---
 
-## ¿Cómo copiarte el repositorio y verlo localmente?
+## :book:   ¿Cómo copiarte el repositorio y verlo localmente?
 
 - Desde la terminal creas una carpeta para tener el proyecto: `mkdir cafeteria`
 
@@ -20,14 +18,17 @@ En este proyecto simulamos pedidos de los productos en una cafetería en Python 
 
 ---
 
-## ¿Cómo están organizados los archivos?
+## :book:  ¿Cómo están organizados los archivos?
 
 ```
-__init__.py
-connection.py
-main.py
-product.py
-product_dao.py
+>connection
+   __init__.py
+   connection.py
+   main.py
+   product.py
+   product_dao.py
+.gitignore
+README.md
 ```
 
 ### __init__.py
@@ -55,13 +56,17 @@ La clase también tiene los métodos: getters, setters y toString
 
 
 ### product_dao.py
-Clase utilizada para acceder a una base de datos Postgres y realizar operaciones CRUD (Crear, Leer, Actualizar y Eliminar) sobre Productos.
-Contiene los métodos de clase seleccionar, insertar, actualizar y eliminar correspondientes a las operaciones CRUD.
+
+Clase utilizada para acceder a una base de datos **Postgresql** y realizar operaciones **CRUD** (CREATE-Crear-, READ-Leer-, UPDATE-Actualizar- y DELETE-Eliminar-) sobre Productos.
+
+Contiene los métodos de clase: seleccionar, insertar, actualizar y eliminar correspondientes a las operaciones CRUD.
 
 
 ---
 
-## UML
+## :book: UML
+
+El diagrama UML de las clases
 
 ![image](https://github.com/CodeSystem2022/ERROR-404_Proyecto_3S/assets/72580574/76caa729-235b-4aed-ac3f-9ba623ea9860)
 
