@@ -1,6 +1,6 @@
 # :book:Bienvenidos a la wiki de ERROR-404_Proyecto_3S:book:
 
-En este proyecto simulamos pedidos de los productos en una **cafetería** en Python(lenguaje de programación) y usaremos PostgreSQL(base de datos).
+En este proyecto simulamos pedidos de los productos en una <img width="30" height="30" src="https://img.icons8.com/external-photo3ideastudio-lineal-color-photo3ideastudio/30/external-cafeteria-cholesterol-photo3ideastudio-lineal-color-photo3ideastudio.png" alt="productos de cafeteria"/> **cafetería** en Python(lenguaje de programación) y usaremos PostgreSQL(base de datos).
 
 ---
 
