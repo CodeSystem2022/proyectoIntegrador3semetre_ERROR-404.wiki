@@ -64,9 +64,9 @@ Contiene los métodos de clase: seleccionar, insertar, actualizar y eliminar cor
 
 
 Se crearon 2 nuevos métodos:
- acerca_de : Muestra los integrantes del equipo que participaron en el proyecto. Alumnos de la Tecnicatura Universitaria en Programación. 
- salir : Muestra mensaje de salida y sale del programa.
- def acerca_de(self):
+1. acerca_de : Muestra los integrantes del equipo que participaron en el proyecto. Alumnos de la Tecnicatura Universitaria en Programación.
+2. salir : Muestra mensaje de salida y sale del programa.
+  
 ![image](https://github.com/CodeSystem2022/ERROR-404_Proyecto_3S/assets/77640142/f66a531f-987e-4f76-b075-752b9ed1fabc)
 
 
