@@ -1,10 +1,10 @@
-# :book:  Bienvenidos a la wiki de ERROR-404_Proyecto_3S
+# :book:Bienvenidos a la wiki de ERROR-404_Proyecto_3S:book:
 
-En este proyecto simulamos pedidos de los productos en una cafetería en Python y usaremos PostgreSQL.
+En este proyecto simulamos pedidos de los productos en una **cafetería** en Python(lenguaje de programación) y usaremos PostgreSQL(base de datos).
 
 ---
 
-## :book:   ¿Cómo copiarte el repositorio y verlo localmente?
+## :book:¿Cómo copiarte el repositorio y verlo localmente?:book:
 
 - Desde la terminal creas una carpeta para tener el proyecto: `mkdir cafeteria`
 
@@ -61,18 +61,21 @@ Contiene los métodos de clase: seleccionar, insertar, actualizar y eliminar cor
 
 
 Se crearon 2 nuevos métodos:
-1. acerca_de : Muestra los integrantes del equipo que participaron en el proyecto. Alumnos de la Tecnicatura Universitaria en Programación.
-2. salir : Muestra mensaje de salida y sale del programa.
+
+1. **acerca_de**: muestra los integrantes del equipo que participaron en el proyecto. Alumnos de la Tecnicatura Universitaria en Programación en UNT-FRSR.
+
+2. **salir**: muestra mensaje de salida y sale del programa.
   
-![image](https://github.com/CodeSystem2022/ERROR-404_Proyecto_3S/assets/77640142/f66a531f-987e-4f76-b075-752b9ed1fabc)
 
 
 ### main.py
+
+
 ---
 
-## :book: UML
+## :book:UML:book:
 
-El diagrama UML de las clases
+El diagrama UML de las clases utilizadas en el proyecto:
 
 ![image](https://github.com/CodeSystem2022/ERROR-404_Proyecto_3S/assets/72580574/76caa729-235b-4aed-ac3f-9ba623ea9860)
 
