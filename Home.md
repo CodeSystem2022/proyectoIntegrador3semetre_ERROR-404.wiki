@@ -79,9 +79,17 @@ La clase también tiene los métodos: getters, setters y toString
 
 ### product_dao.py
 
-Clase utilizada para acceder a una base de datos **Postgresql** y realizar operaciones **CRUD** (CREATE-Crear-, READ-Leer-, UPDATE-Actualizar- y DELETE-Eliminar-) sobre Productos.
+Clase utilizada para acceder a una base de datos **Postgresql** y realizar operaciones **CRUD**, sobre Productos:
 
-Contiene los métodos de clase: seleccionar, insertar, actualizar y eliminar correspondientes a las operaciones CRUD.
+- **CREATE**, Crear
+
+- **READ**, Leer
+
+- **UPDATE**, Actualizar
+
+- **DELETE**, Eliminar 
+
+Contiene los métodos de clase: seleccionar, insertar, actualizar y eliminar correspondientes a las operaciones CRUD. Aunque en este MVP solo implementamos los métodos: seleccionar e insertar, quedando pendientes como funcionalidad a agregar: actualizar y eliminar (dejamos comentadas ya ambos métodos para su posterior implementación).
 
 ---
 
