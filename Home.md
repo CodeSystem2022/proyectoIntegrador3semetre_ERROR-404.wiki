@@ -1,10 +1,10 @@
-# :book:Bienvenidos a la wiki de ERROR-404_Proyecto_3S:book:
+# <img width="48" height="48" src="https://img.icons8.com/emoji/48/blue-book.png" alt="blue-book"/> Bienvenidos a la wiki de ERROR-404_Proyecto_3S
 
 En este proyecto simulamos pedidos de los productos en una <img width="30" height="30" src="https://img.icons8.com/external-photo3ideastudio-lineal-color-photo3ideastudio/30/external-cafeteria-cholesterol-photo3ideastudio-lineal-color-photo3ideastudio.png" alt="productos de cafeteria"/> **cafetería** en<img width="30" height="30" src="https://img.icons8.com/color/30/python--v1.png" alt="python"/> **Python** (lenguaje de programación) y usaremos <img width="30" height="30" src="https://img.icons8.com/color/30/postgreesql.png" alt="postgreesql"/> **Postgreql**(base de datos).
 
 ---
 
-## :book:¿Cómo copiarte el repositorio y verlo localmente?:book:
+##  <img width="30" height="30" src="https://img.icons8.com/emoji/30/green-book.png" alt="green-book"/> ¿Cómo copiarte el repositorio y verlo localmente?
 
 - Desde la terminal creas una carpeta para tener el proyecto: `mkdir cafeteria`
 
@@ -18,7 +18,7 @@ En este proyecto simulamos pedidos de los productos en una <img width="30" heigh
 
 ---
 
-## :book:  ¿Cómo están organizados los archivos?
+##  <img width="30" height="30" src="https://img.icons8.com/emoji/30/green-book.png" alt="green-book"/> ¿Cómo están organizados los archivos?
 
 ```
 >cafeteria
@@ -33,6 +33,30 @@ README.md
 
 
 ### connection.py
+
+Para obtener la conexión con la base de datos.
+
+Tiene como atributos los datos necesarios para la conexión a la base de datos:
+
+- **_DATABASE**, el nombre de la base de datos
+
+- **_USERNAME**, el usuario de la base de datos
+
+- **_PASSWORD**, la contraseña, 
+
+- **_DB_PORT**, el puerto
+
+- **_HOST**, el host
+
+- **_conexion**, la conexión 
+
+- **_cursor**, el cursor.
+
+Y los métodos:
+
+- **obtenerConexion**
+
+- **obtenerCursor**
 
 
 ### product.py
@@ -58,6 +82,11 @@ Contiene los métodos de clase: seleccionar, insertar, actualizar y eliminar cor
 
 ### sistema.py
 
+Una única clase **banner**, con los siguientes métodos:
+
+- **mostrar_banner**
+
+- **mostrar_menu**, con las opciones de: 1. Realizar pedido / 2. Acerca de / 3. Administrar productos / 4. Salir, las cuales invocan cada una a sus respectivas funciones para hacer la opción de menú elegida.
 
 
 Se crearon 2 nuevos métodos:
@@ -79,7 +108,7 @@ Se creó el archivo main.py para correr el programa Cafetería. Con los siguient
 
 ---
 
-## :book:UML:book:
+##  <img width="30" height="30" src="https://img.icons8.com/emoji/30/green-book.png" alt="green-book"/> UML
 
 El diagrama UML de las clases utilizadas en el proyecto:
 
