@@ -1,4 +1,4 @@
-**Proyecto Cafetería**
+<img width="40" height="40" src="https://img.icons8.com/external-photo3ideastudio-lineal-color-photo3ideastudio/40/external-cafeteria-cholesterol-photo3ideastudio-lineal-color-photo3ideastudio.png" alt="productos de cafeteria"/> **Proyecto Cafetería** <img width="40" height="40" src="https://img.icons8.com/external-photo3ideastudio-lineal-color-photo3ideastudio/40/external-cafeteria-cholesterol-photo3ideastudio-lineal-color-photo3ideastudio.png" alt="productos de cafeteria"/> 
 
 ---
 
