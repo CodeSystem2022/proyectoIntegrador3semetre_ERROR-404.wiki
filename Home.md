@@ -24,9 +24,10 @@ En este proyecto simulamos pedidos de los productos en una cafetería en Python 
 >connection
    __init__.py
    connection.py
-   main.py
    product.py
    product_dao.py
+   sistema.py
+   main.py
 .gitignore
 README.md
 ```
@@ -35,9 +36,6 @@ README.md
 
 
 ### connection.py
-
-
-### main.py
 
 
 ### product.py
@@ -61,7 +59,18 @@ Clase utilizada para acceder a una base de datos **Postgresql** y realizar opera
 
 Contiene los métodos de clase: seleccionar, insertar, actualizar y eliminar correspondientes a las operaciones CRUD.
 
+### sistema.py
 
+
+
+Se crearon 2 nuevos métodos:
+ acerca_de : Muestra los integrantes del equipo que participaron en el proyecto. Alumnos de la Tecnicatura Universitaria en Programación. 
+ salir : Muestra mensaje de salida y sale del programa.
+ def acerca_de(self):
+![image](https://github.com/CodeSystem2022/ERROR-404_Proyecto_3S/assets/77640142/f66a531f-987e-4f76-b075-752b9ed1fabc)
+
+
+### main.py
 ---
 
 ## :book: UML
