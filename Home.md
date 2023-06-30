@@ -70,6 +70,11 @@ Se crearon 2 nuevos métodos:
 
 ### main.py
 
+Se creó el archivo main.py para correr el programa Cafetería. Con los siguientes opciones:
+ *opción 1: **realizar_pedido**
+ *opción 2: **acerca_de**
+ *opción 3: **menu_sistema**
+ *opción 4: **salir**
 
 ---
 
