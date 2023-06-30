@@ -81,13 +81,13 @@ La clase también tiene los métodos: getters, setters y toString
 
 Clase utilizada para acceder a una base de datos **Postgresql** y realizar operaciones **CRUD**, sobre Productos:
 
-- **CREATE**, Crear
+- **CREATE** (crear)
 
-- **READ**, Leer
+- **READ** (leer)
 
-- **UPDATE**, Actualizar
+- **UPDATE** (actualizar)
 
-- **DELETE**, Eliminar 
+- **DELETE** (eliminar) 
 
 Contiene los métodos de clase: seleccionar, insertar, actualizar y eliminar correspondientes a las operaciones CRUD. Aunque en este MVP solo implementamos los métodos: seleccionar e insertar, quedando pendientes como funcionalidad a agregar: actualizar y eliminar (dejamos comentadas ya ambos métodos para su posterior implementación).
 
