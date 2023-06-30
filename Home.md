@@ -21,8 +21,7 @@ En este proyecto simulamos pedidos de los productos en una cafetería en Python 
 ## :book:  ¿Cómo están organizados los archivos?
 
 ```
->connection
-   __init__.py
+>cafeteria
    connection.py
    product.py
    product_dao.py
@@ -31,8 +30,6 @@ En este proyecto simulamos pedidos de los productos en una cafetería en Python 
 .gitignore
 README.md
 ```
-
-### __init__.py
 
 
 ### connection.py
