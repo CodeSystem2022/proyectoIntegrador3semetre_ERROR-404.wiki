@@ -31,6 +31,7 @@ En este proyecto simulamos pedidos de los productos en una <img width="30" heigh
 README.md
 ```
 
+---
 
 ### connection.py
 
@@ -58,6 +59,7 @@ Y los métodos:
 
 - **obtenerCursor**
 
+---
 
 ### product.py
 
@@ -73,6 +75,7 @@ Dichos atributos corresponden a los que tenemos en la tabla de la **Base de dato
 
 La clase también tiene los métodos: getters, setters y toString
 
+---
 
 ### product_dao.py
 
@@ -80,31 +83,42 @@ Clase utilizada para acceder a una base de datos **Postgresql** y realizar opera
 
 Contiene los métodos de clase: seleccionar, insertar, actualizar y eliminar correspondientes a las operaciones CRUD.
 
+---
+
 ### sistema.py
 
 Una única clase **banner**, con los siguientes métodos:
 
 - **mostrar_banner**
 
-- **mostrar_menu**, con las opciones de: 1. Realizar pedido / 2. Acerca de / 3. Administrar productos / 4. Salir, las cuales invocan cada una a sus respectivas funciones para hacer la opción de menú elegida.
+- **mostrar_menu**, con las opciones de: 
+
+1. **Realizar pedido**: muestra la lista de los productos disponibles con sus precios, permite ir ingresando los productos en el pedido, muestra el pedido completo y realiza el pago. 
+
+2. **Acerca de**: muestra los integrantes del equipo que participaron en el proyecto. Alumnos de la Tecnicatura Universitaria en Programación en UNT-FRSR. 
+
+3. **Administrar productos**: para agregar nuevos productos  y ampliar los productos a vender en la cafetería 
+
+4. **Salir**: muestra mensaje de salida y sale del programa. 
+
+Las cuales invocan cada una a sus respectivas funciones para hacer la opción de menú elegida.
 
 
-Se crearon 2 nuevos métodos:
 
-1. **acerca_de**: muestra los integrantes del equipo que participaron en el proyecto. Alumnos de la Tecnicatura Universitaria en Programación en UNT-FRSR.
-
-2. **salir**: muestra mensaje de salida y sale del programa.
   
-
+---
 
 ### main.py
 
-Se creó el archivo main.py para correr el programa Cafetería. Con los siguientes opciones:
+Se creó el archivo main.py para correr el programa Cafetería, con los siguientes opciones:
  
- * opción 1: **realizar_pedido**
- * opción 2: **acerca_de**
- * opción 3: **menu_sistema**
- * opción 4: **salir**
+ - opción 1: **realizar_pedido**
+
+ - opción 2: **acerca_de**
+
+ - opción 3: **menu_sistema**
+
+ - opción 4: **salir**
 
 ---
 
